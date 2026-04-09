@@ -29,14 +29,12 @@ htmlcov/
 .mplconfig/
 
 # Data artifacts (keep placeholders only)
-data/raw/*.txt
-data/raw/*.zip
-data/processed/*.csv
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
 # Result artifacts (keep placeholders only)
-results/*.png
-results/*.csv
-results/*.txt
+results/*
 !results/.gitkeep
